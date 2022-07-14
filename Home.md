@@ -1,1 +1,1 @@
-Welcome to the ImageMaps wiki! 
+There is nothing here.
